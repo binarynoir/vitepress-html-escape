@@ -66,7 +66,7 @@ describe('vitepress build', () => {
 
     it('works with vitepress-markdown-tags, VitePress components and plain HTML', () => {
       expect(page).toContain('<span class="md-tag md-tag--green">Done</span>');
-      expect(page).toContain('<span class="VPBadge tip">');
+      expect(page).toMatch(/<span class="VPBadge tip"[^>]*>/);
       expect(page).toContain('<kbd>Ctrl</kbd>+<kbd>C</kbd><br>');
     });
 
