@@ -78,6 +78,8 @@ describe('enableHtmlEscapeHints', () => {
     vi.advanceTimersByTime(1);
     expect(popover()).not.toBeNull();
     pointer('pointerout', hint(), document.getElementById('other'));
+    // Time to move onto the popover, to read or zoom into it.
+    vi.advanceTimersByTime(200);
     expect(popover()).toBeNull();
   });
 

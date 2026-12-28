@@ -243,8 +243,8 @@ The plugin doesn't touch them, so they aren't shown as code.
 
 Escaping keeps the build green, but the mistake is still on the page. Turn on
 `hints` and every spot the plugin escaped or corrected gets a wavy underline
-and a `not-allowed` cursor. Hover it (or click or tap it) and a popover says
-what is wrong, how to fix it, and where it is in the source:
+and a `not-allowed` cursor. Hover it, click or tap it, or move to it
+with Tab, and a popover says what is wrong, how to fix it, and where it is in the source:
 
 > guide/api.md, line 12
 >
@@ -296,8 +296,9 @@ frontmatter.
 
 | `enableHtmlEscapeHints` option | Default | Description                                                                  |
 | ------------------------------ | ------- | ---------------------------------------------------------------------------- |
-| `hover`                        | `true`  | Show the popover on mouse hover. `false` for click and tap only.             |
+| `hover`                        | `true`  | Show the popover on mouse hover. `false` turns off hover.                    |
 | `hoverDelay`                   | `300`   | Milliseconds the mouse rests on a hint before the popover shows.             |
+| `keyboard`                     | `true`  | Give each hint a tab stop, and show its popover while it has focus.          |
 | `injectStyles`                 | `true`  | Inject the default styles. `false` lets you style `.html-escape-hint` yours. |
 
 The default look follows VitePress theme colors. Override it with the
